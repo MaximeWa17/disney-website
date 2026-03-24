@@ -1,0 +1,58 @@
+.banner {
+	background-image: linear-gradient(-225deg, rgba(0,0,0,0.8) 0% , rgba(0,0,0,0.2) 50%), url(../../images/disneyback.jpg);
+	color: White;
+	padding: 230px 0px;
+	background-size: Cover ;
+	background-position: center 90% ;
+    width: 100%;        
+    margin: 0;
+}
+
+.banner h1 {
+	font-size: 50px;
+}
+
+.banner h2 {
+	font-size: 30px;
+	font-weight: lighter;
+	opacity: 0.9;
+	margin-bottom: 40;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(10, 10, 15, 0.95);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+nav a.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+nav ul a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+nav ul a:hover {
+  color: #E8C96D;
+}
